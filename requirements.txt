@@ -1,0 +1,6 @@
+-r core/requirement.txt
+
+# Optional compression tooling used by the local overlays.
+
+compressed-tensors
+llmcompressor
